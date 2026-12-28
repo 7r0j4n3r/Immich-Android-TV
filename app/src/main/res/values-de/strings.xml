@@ -1,5 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Deutsche Übersetzung -->
+<!--
+  ~ Copyright 2020 Google LLC
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     http://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+
 <resources>
     <!-- Strings for the "No Firebase" screen -->
     <string name="no_firebase_title">Firebase nicht eingerichtet</string>
@@ -77,7 +92,6 @@
     <string name="server_url_text">Server-Adresse</string>
     <string name="done">Fertig</string>
 
-
     <!-- Auth by phone -->
     <string name="scan_qr_below">QR-Code unten scannen</string>
     <string name="or_enter_code_on_site">Oder den Code auf https://immich.giejay.nl eingeben</string>
@@ -115,6 +129,8 @@
     <string name="set_people_screensaver_error">Bitte in den Bildschirmschoner-Einstellungen die Immich-Personen auswählen</string>
     <string name="customize_metadata">Bildinfos anpassen</string>
     <string name="configure_metadata_screensaver">Festlegen, was der Bildschirmschoner zeigt</string>
+    <string name="screensaver_uses_slider_overlay">Diashow-Overlay verwenden</string>
+    <string name="screensaver_uses_slider_overlay_desc">Overlay-Layout der Diashow auch im Bildschirmschoner nutzen</string>
     <string name="include_videos">Videos einbeziehen</string>
     <string name="include_videos_screensaver">Auch Videos im Bildschirmschoner zeigen</string>
     <string name="play_sound">Ton abspielen</string>
@@ -131,13 +147,6 @@
     <string name="slide_animation_speed_desc">Dauer des Bildwechsels in Millisekunden</string>
     <string name="show_description_slideshow">Beschreibung zeigen</string>
     <string name="show_description_slideshow_desc">Beschreibung des Fotos in der Diashow zeigen</string>
-    <string name="show_progress_bar_slideshow">Fortschrittsbalken zeigen</string>
-    <string name="show_progress_bar_slideshow_desc">Schmalen Fortschrittsbalken unten während der Diashow zeigen</string>
-    <string name="overlay_on_request">Foto-Overlay erst mit OK zeigen</string>
-    <string name="overlay_on_request_desc">Fotos öffnen ohne Overlay. OK zeigt es zusammen mit der Mediensteuerung; Zurück schließt erst die Steuerung, dann das Overlay.</string>
-    <string name="auto_hide_controls">Mediensteuerung automatisch ausblenden</string>
-    <string name="auto_hide_controls_desc">Blendet die Steuerung nach dieser Zeit ohne Tastendruck aus, auch bei Pause. Wenn ausgeschaltet, geschieht das nur während der Wiedergabe.</string>
-    <string name="auto_hide_controls_off">Aus</string>
     <string name="show_media_count_slideshow">Anzahl zeigen</string>
     <string name="show_media_count_slideshow_desc">Gesamtzahl der Fotos und Nummer des aktuellen Fotos zeigen</string>
     <string name="show_date_slideshow">Datum zeigen</string>
@@ -171,6 +180,13 @@
     <string name="zoom_effect_percent_desc">Wie stark gezoomt wird</string>
     <string name="pan_effect_percent">Stärke des Schwenks in %</string>
     <string name="pan_effect_percent_desc">Wie stark geschwenkt wird</string>
+    <string name="show_progress_bar_slideshow">Fortschrittsbalken zeigen</string>
+    <string name="show_progress_bar_slideshow_desc">Schmalen Fortschrittsbalken unten während der Diashow zeigen</string>
+    <string name="overlay_on_request">Foto-Overlay erst mit OK zeigen</string>
+    <string name="overlay_on_request_desc">Fotos öffnen ohne Overlay. OK zeigt es zusammen mit der Mediensteuerung; Zurück schließt erst die Steuerung, dann das Overlay.</string>
+    <string name="auto_hide_controls">Mediensteuerung automatisch ausblenden</string>
+    <string name="auto_hide_controls_desc">Blendet die Steuerung nach dieser Zeit ohne Tastendruck aus, auch bei Pause. Wenn ausgeschaltet, geschieht das nur während der Wiedergabe.</string>
+    <string name="auto_hide_controls_off">Aus</string>
 
     <!-- Other preferences -->
     <string name="photos_in_albums">Fotos in Alben</string>
@@ -188,6 +204,8 @@
     <string name="enable_debug_mode">Fehlersuche einschalten</string>
     <string name="enable_debug_mode_desc">Einschalten, wenn etwas nicht funktioniert.</string>
     <string name="load_selected_item_as_background">Auswahl als Hintergrund</string>
+    <string name="image_cache_size">Größe des Bildcaches</string>
+    <string name="image_cache_size_desc">Maximaler Speicherplatz für heruntergeladene Fotos auf diesem Gerät. Gilt beim nächsten vollständigen Start der App (App ganz beenden oder Fernseher neu starten); beim Verkleinern wird der Cache dabei geleert. Standard: 250 MB.</string>
     <string name="load_selected_item_as_background_desc">Das gerade gewählte Foto oder Album als Hintergrund zeigen</string>
     <string name="user_id">Benutzer-ID</string>
     <string name="user_id_desc">Deine Benutzer-ID, wird für die Fehlersuche gebraucht</string>
@@ -209,7 +227,9 @@
     <string name="general">Allgemein</string>
     <string name="general_desc">Allgemeine Einstellungen</string>
     <string name="ordering">Sortierung</string>
+    <string name="ordering_desc">Standardreihenfolge für Alben und Fotos</string>
     <string name="slideshow">Diashow</string>
+    <string name="slideshow_desc">Intervall, Übergänge, Qualität und Effekte</string>
     <string name="other">Sonstiges</string>
     <string name="screensaver_settings">Bildschirmschoner</string>
     <string name="debug_settings">Fehlersuche</string>
@@ -247,6 +267,10 @@
     <string name="enter_server_url">Bitte eine Server-Adresse eingeben (https://…)</string>
     <string name="enter_api_key">Bitte einen API-Schlüssel eingeben. Falls du ihn schon eingegeben hast: Feld noch einmal markieren und OK drücken, nicht Zurück.</string>
     <string name="enter_valid_server_url">Bitte eine gültige Server-Adresse eingeben (https://…)</string>
+    <string name="server_check_in_progress">Server wird geprüft…</string>
+    <string name="server_check_not_immich">Diese Adresse hat geantwortet, aber nicht als Immich-Server. Verwende die Server-Adresse ohne Pfad, zum Beispiel https://immich.example.org</string>
+    <string name="server_check_http_error">Der Server hat auf /api/server/ping mit Fehler %1$d geantwortet. Prüfe die Adresse und deinen Reverse-Proxy.</string>
+    <string name="server_check_unreachable">Der Server ist nicht erreichbar. Prüfe die Adresse, dein Netzwerk und die Einstellung zur SSL-Prüfung.</string>
 
     <!-- Auth by phone -->
     <string name="or_enter_code_on_auth_url">Oder den Code %1$s auf %2$s eingeben</string>
@@ -300,7 +324,6 @@
     <string name="left">Links</string>
     <string name="right">Rechts</string>
 
-
     <string name="already_added_metadata">Du hast schon alle möglichen Bildinfos hinzugefügt</string>
     <string name="no_items_to_play">Nichts zum Abspielen da</string>
     <string name="no_assets_for_screensaver">Für den Bildschirmschoner gibt es keine Fotos. Bitte in den Einstellungen eine andere Art wählen</string>
@@ -321,22 +344,8 @@
     <string name="favorite_removed">Aus Favoriten entfernt</string>
     <string name="favorite_add_failed">Hinzufügen zu Favoriten fehlgeschlagen</string>
     <string name="favorite_remove_failed">Entfernen aus Favoriten fehlgeschlagen</string>
-    <plurals name="folders_subfolder_count">
-        <item quantity="one">%d Unterordner</item>
-        <item quantity="other">%d Unterordner</item>
-    </plurals>
-    <string name="image_cache_size">Größe des Bildcaches</string>
-    <string name="image_cache_size_desc">Maximaler Speicherplatz für heruntergeladene Fotos auf diesem Gerät. Gilt beim nächsten vollständigen Start der App (App ganz beenden oder Fernseher neu starten); beim Verkleinern wird der Cache dabei geleert. Standard: 250 MB.</string>
-    <string name="server_check_in_progress">Server wird geprüft…</string>
-    <string name="server_check_not_immich">Diese Adresse hat geantwortet, aber nicht als Immich-Server. Verwende die Server-Adresse ohne Pfad, zum Beispiel https://immich.example.org</string>
-    <string name="server_check_http_error">Der Server hat auf /api/server/ping mit Fehler %1$d geantwortet. Prüfe die Adresse und deinen Reverse-Proxy.</string>
-    <string name="server_check_unreachable">Der Server ist nicht erreichbar. Prüfe die Adresse, dein Netzwerk und die Einstellung zur SSL-Prüfung.</string>
 
-    <!-- Ergänzte Übersetzungen -->
-    <string name="screensaver_uses_slider_overlay">Diashow-Overlay verwenden</string>
-    <string name="screensaver_uses_slider_overlay_desc">Overlay-Layout der Diashow auch im Bildschirmschoner nutzen</string>
-    <string name="ordering_desc">Standardreihenfolge für Alben und Fotos</string>
-    <string name="slideshow_desc">Intervall, Übergänge, Qualität und Effekte</string>
+    <!-- Themes & Accents -->
     <string name="theme_bento">Bento</string>
     <string name="theme_ambient">Ambient</string>
     <string name="theme_gallery">Galerie</string>
@@ -348,6 +357,8 @@
     <string name="accent_rose">Rosé</string>
     <string name="accent_violet">Violett</string>
     <string name="accent_white">Weiß</string>
+
+    <!-- Shell, Home & Appearance -->
     <string name="home_overview">Start</string>
     <string name="greeting_tonight">Heute Abend</string>
     <string name="hero_play">Abspielen</string>
@@ -381,6 +392,10 @@
     <plurals name="folders_video_count">
         <item quantity="one">%d Video</item>
         <item quantity="other">%d Videos</item>
+    </plurals>
+    <plurals name="folders_subfolder_count">
+        <item quantity="one">%d Unterordner</item>
+        <item quantity="other">%d Unterordner</item>
     </plurals>
     <string name="screensaver_status_idle">Startet bei Inaktivität · Intervall %1$d Sek.</string>
     <string name="seasonal_subtitle">Fotos aus dieser Jahreszeit</string>
@@ -461,8 +476,10 @@
     <string name="settings_category_view">Ansicht &amp; Diashow</string>
     <string name="settings_category_overlay">Foto-Overlay</string>
     <string name="settings_category_screensaver">Bildschirmschoner</string>
-    <string name="settings_category_channels">Kanäle auf dem Startbildschirm</string>
+    <string name="settings_category_channels">Startbildschirmkanäle</string>
     <string name="settings_category_debug">Erweitert &amp; Fehlersuche</string>
+
+    <!-- Overlay Editor -->
     <string name="overlay_editor_title">Foto-Overlay</string>
     <string name="overlay_breadcrumb">Einstellungen · Diashow</string>
     <string name="overlay_layout_for">Layout für</string>
@@ -577,6 +594,8 @@
     <string name="search_invalid_date">Gib einen gültigen Zeitraum ein (JJJJ-MM-TT).</string>
     <string name="search_loading">Suche läuft…</string>
     <string name="search_no_results">Keine passenden Fotos oder Videos.</string>
+
+    <!-- Phase 5b: Bento design fidelity & calm UX -->
     <plurals name="person_photo_count">
         <item quantity="one">%1$s Foto</item>
         <item quantity="other">%1$s Fotos</item>
