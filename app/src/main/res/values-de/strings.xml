@@ -508,7 +508,7 @@
     <string name="overlay_readability_none">Ohne</string>
     <string name="overlay_visibility_label">Sichtbarkeit</string>
     <string name="overlay_visibility_always">Immer</string>
-    <string name="overlay_visibility_on_pause">Bei Pause</string>
+    <string name="overlay_visibility_on_pause">Pause</string>
     <string name="overlay_visibility_never">Nie</string>
     <string name="overlay_fields_in_zone">Felder im Bereich %1$s</string>
     <string name="overlay_available_fields">Verfügbare Felder</string>
